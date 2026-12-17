@@ -1,49 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="mn">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BIY_Daalt</title>
+    <title>BIY_Daalt - Asia Guide</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
     <link rel="stylesheet" href="bdaalt.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="travel2.css">
 </head>
 <body>
+
+    <!-- Дээд цэс (Navbar) -->
     <header>
         <nav class="navbar">
             <div class="logo">
-                <img src="zuragg/logoo.png" alt="">
+                <img src="logo.png" alt="Logo">
             </div>
             <div class="menu">
                 <a href="#">ЧИГЛЭЛ</a>
                 <a href="#">ТУСЛАМЖ</a>
                 <a href="#">ҮЙЛЧИЛГЭЭ</a>
-                <a href="#">ХОЛБОГДОХ</a>
-                <a href="#"></a>
+                <a href="#footer">ХОЛБОГДОХ</a>
             </div>
             <a href="#myLogin" class="login">НЭВТРЭХ</a>
         </nav>
     </header>
+
+    <!-- Видеотой Hero хэсэг -->
     <div class="head">
-            <video class="video" autoplay muted loop playsinline>
-                 <source src="zuragg/14334980_3840_2160_60fps.mp4" type="video/mp4">
-            </video>
+        <video class="video" autoplay muted loop playsinline>
+            <source src="zuragg/14334980_3840_2160_60fps.mp4" type="video/mp4">
+        </video>
         <div class="text">
-             <p><span>2026~2027</span><br>ОНЫ ӨВЛИЙН АЯЛАЛУУД<br>ЗАРЛАГДЛАА!</p>
+            <p><span>2026~2027</span><br>ОНЫ ӨВЛИЙН АЯЛАЛУУД<br>ЗАРЛАГДЛАА!</p>
         </div>
         <div class="text2">
-            <p>АЗИЙН <br>ОРНУУД~ИЙН <br> <span>ЭРТНИЙ СОЁЛ</span> <br>БОЛОН <br> <span>ОРЧИН  ҮЕИЙН  <br>ХӨГЖИЛ</span> <br>ДЭВШЛИЙН <br>ГАЙХАМШГИЙГ <br>МЭДЭРЦГЭЭЕ! </p>
+            <p>АЗИЙН <br>ОРНУУДЫН <br> <span>ЭРТНИЙ СОЁЛ</span> <br>БОЛОН <br> <span>ОРЧИН ҮЕИЙН <br>ХӨГЖИЛ</span> <br>ДЭВШЛИЙН <br>ГАЙХАМШГИЙГ <br>МЭДЭРЦГЭЭЕ!</p>
         </div>
-        <div class="button1">
-            <a href="#">ЗАРДАЛ ТООЦООЛОХ</a>
-        </div>
-        <div class="button2">
-            <a href="#">ДЭЛГЭРЭНГҮЙ</a>
-        </div>
-        <div class="button3">
-            <a href="#">АЯЛАЛ ЗАХИАЛАХ</a>
+        <div class="hero-buttons">
+            <div class="button1"><a href="#">ЗАРДАЛ ТООЦООЛОХ</a></div>
+            <div class="button2"><a href="#">ДЭЛГЭРЭНГҮЙ</a></div>
+            <div class="button3"><a href="#">АЯЛАЛ ЗАХИАЛАХ</a></div>
         </div>
     </div>
-    <div class="login_box"  id="myLogin">
+
+    <!-- Нэвтрэх цонх (Modal) -->
+    <div class="login_box" id="myLogin">
         <a href="#" class="close_btn">×</a>
         <h2>WELCOME BACK!</h2>
         <p>АЯЛЛЫН ЕРТӨНЦӨД ТАВТАЙ МОРИЛ.</p>
@@ -55,15 +58,198 @@
             <h4>Нууц үг</h4>
             <input type="password" placeholder="Password">
         </div>
-        <button class="loginnn">
-            <a href="#">НЭВТРЭХ</a> 
-        </button>
+        <button class="loginnn"><a href="#">НЭВТРЭХ</a></button>
         <div class="burt">
             <p>Бүртгэлгүй юу?</p>
-            <a href="">Бүртгүүлэх</a>
+            <a href="#">Бүртгүүлэх</a>
         </div>
-        
     </div>
+
+    <!-- Хайлтын хэсэг (Search Box) -->
+    <div class="search-box">
+        <div class="search-grid">
+            <div class="filter-group">
+                <label class="labelo">🌍 Бүс Нутаг / Чиглэл</label>
+                <div class="custom-select">
+                    <button class="selected-btn" onclick="toggleMenu('month-menu')">
+                        <span>Аялалын хуваарь (2026-2027)</span>
+                        <span><i class="fa-solid fa-angle-down"></i></span>
+                    </button>
+                    <div class="select-menu" id="month-menu">
+                        <a href="schedule.html?month=all" class="selected-item">Бүгд</a>
+                        <a href="schedule.html?month=2026-12" class="selected-item">2026 оны 12-р сар</a>
+                        <a href="schedule.html?month=2027-1" class="selected-item">2027 оны 1-р сар</a>
+                        <a href="schedule.html?month=2027-2" class="selected-item">2027 оны 2-р сар</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label class="labelo">📅 Улирал / Сар</label>
+                <div class="custom-select">
+                    <button class="selected-btn" onclick="toggleMenu('season-menu')">
+                        <span id="season-text">Өвөл (12- 2 сар)</span>
+                        <span><i class="fa-solid fa-angle-down"></i></span>
+                    </button>
+                    <div class="select-menu" id="season-menu">
+                        <button class="selected-item" onclick="selectOption('season-text', 'Өвөл (12- 2 сар)', 'season-menu')">Өвөл (12- 2 сар)</button>
+                        <button class="selected-item" onclick="selectOption('season-text', 'Хавар (3- 5 сар)', 'season-menu')">Хавар (3- 5 сар)</button>
+                        <button class="selected-item" onclick="selectOption('season-text', 'Зун (6- 8 сар)', 'season-menu')">Зун (6- 8 сар)</button>
+                        <button class="selected-item" onclick="selectOption('season-text', 'Намар (9- 11 сар)', 'season-menu')">Намар (9- 11 сар)</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label class="labelo">👥 Аялагчдын Тоо</label>
+                <div class="custom-select">
+                    <button class="selected-btn" onclick="toggleMenu('guest-menu')">
+                        <span id="guest-text">1-2 хүн (Ганцаар / Хосоор)</span>
+                        <span><i class="fa-solid fa-angle-down"></i></span>
+                    </button>
+                    <div class="select-menu" id="guest-menu">
+                        <button class="selected-item" onclick="selectOption('guest-text', '1-2 хүн (Ганцаар / Хосоор)', 'guest-menu')">1-2 хүн (Ганцаар / Хосоор)</button>
+                        <button class="selected-item" onclick="selectOption('guest-text', '3-5 хүн (Гэр Бүл)', 'guest-menu')">3-5 хүн (Гэр Бүл)</button>
+                        <button class="selected-item" onclick="selectOption('guest-text', '6+ хүн (Хамт олон)', 'guest-menu')">6+ хүн (Хамт олон)</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label class="labelo">🕒 Аяллын Хугацаа</label>
+                <div class="custom-select">
+                    <button class="selected-btn" onclick="toggleMenu('duration-menu')">
+                        <span id="duration-text">4 өдөр / 3 шөнө</span>
+                        <span><i class="fa-solid fa-angle-down"></i></span>
+                    </button>
+                    <div class="select-menu" id="duration-menu">
+                        <button class="selected-item" onclick="selectOption('duration-text', '4 өдөр / 3 шөнө', 'duration-menu')">4 өдөр / 3 шөнө</button>
+                        <button class="selected-item" onclick="selectOption('duration-text', '7 өдөр / 6 шөнө', 'duration-menu')">7 өдөр / 6 шөнө</button>
+                        <button class="selected-item" onclick="selectOption('duration-text', '8 өдөр / 7 шөнө', 'duration-menu')">8 өдөр / 7 шөнө</button>
+                        <button class="selected-item" onclick="selectOption('duration-text', '10 өдөр / 9 шөнө', 'duration-menu')">10 өдөр / 9 шөнө</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Зураг болон тексттэй хэсэг -->
+    <div class="background">
+        <div class="bg-content">
+            <h1 class="tag">ТАНЫ АЯЛЛЫН МӨРӨӨДЛИЙГ БОДИТ БОЛГОХ НЭГ ЦЭГИЙН ЦОГЦ ҮЙЛЧИЛГЭЭ</h1>
+            <p class="tag2">
+                Бид таны аяллын мөрөөдлийг бодит болгохын төлөө бүх үйлчилгээг нэг дороос хүргэж байна. 
+                Дэлхийн олон орны гайхамшигт газруудтай танилцаж, шинэ соёл, өвөрмөц туршлагыг мэдрээрэй. 
+                Таны хүсэл сонирхол, хэрэгцээнд нийцсэн аяллын багцыг санал болгоно.
+            </p>
+        </div>
+    </div>
+
+    <!-- 6 картны хэсэг -->
+    <div class="cards-section">
+        <div class="div">
+            <div class="feature-card div1">
+                <h2>🌎 Олон улсын хамтын ажиллагаа</h2>
+                <p>100+ улсын аялал жуулчлалын байгууллагатай хамтран ажиллах боломж.</p>
+            </div>
+            <div class="feature-card div2">
+                <h2>⌚ Найдвартай аялал</h2>
+                <p>Аяллын бүх үе шатанд мэргэжлийн зохион байгуулалт, дэмжлэг.</p>
+            </div>
+            <div class="feature-card div3">
+                <h2>⌛ 24/7 дэмжлэг</h2>
+                <p>Аяллын туршид хэрэглэгчдэд туслах үйлчилгээ.</p>
+            </div>
+            <div class="feature-card div4">
+                <h2>⚡ Тусгай аяллын багц</h2>
+                <p>Хэрэглэгч бүрийн хүсэл сонирхолд тохирсон аяллын сонголт.</p>
+            </div>
+            <div class="feature-card div5">
+                <h2>💵 Өрсөлдөхүйц үнэ</h2>
+                <p>Чанартай үйлчилгээ, боломжийн үнийн санал.</p>
+            </div>
+            <div class="feature-card div6">
+                <h2>🎁 Уян хатан захиалга</h2>
+                <p>Аяллын хугацаа, чиглэл, багцаа өөрийн хэрэгцээнд тохируулан сонгох.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Утасны апп татах хэсэг -->
+    <div class="gap">
+        <div class="phone">
+            <img src="ss.png" alt="App Preview">
+            <div class="test">
+                <h2 class="test1">IPHONE дээр App Store-оос апп татах дараалал</h2>
+                <div class="step-box test2">1. Эхлээд утасныхаа App Store апп нээнэ.</div>
+                <div class="step-box test3">2. Хайлтын хэсэгт ASIA GUIDE гэж хайна.</div>
+                <div class="step-box test4">3. Татсны дараа ASIA GUIDE апп дарж нээнэ.</div>
+                <div class="step-box test5">4. Аяллын мэдээллийг ашиглахад бэлэн боллоо!</div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Доод хэсэг (Footer & Contact) -->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="Asia Guide">
+                    <span>Asia_Guide</span>
+                </div>
+                <p>
+                    Азийн орнуудын шилдэг аяллын хөтөлбөрийг найдвартай, тав тухтай зохион байгуулна.
+                </p>
+                <div class="socials">
+                    <a href="#">ⓕ</a>
+                    <a href="#">◎</a>
+                    <a href="#">◉</a>
+                    <a href="#">Ⓨ</a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Чиглэлүүд</h3>
+                <a href="#">Хайнан</a>
+                <a href="#">Тайланд (Бангкок - Паттаяа)</a>
+                <a href="#">Вьетнам (Фукуок арал)</a>
+                <a href="#">Малайз - Куала-Лумпур</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Холбоо барих</h3>
+                <p>♧ Улаанбаатар хот, Сүхбаатар дүүрэг</p>
+                <p>✆ +976 7700-1234, 9911-5678</p>
+                <p>✉ info@asiaguide.mn</p>
+                <p>◷ Даваа-Баасан 09:00-18:00</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu(menuId){
+            document.querySelectorAll(".select-menu").forEach(menu => {
+                if (menu.id !== menuId) menu.classList.remove("show");
+            });
+            document.getElementById(menuId).classList.toggle("show");
+        }
+
+        function selectOption(textId, value, menuId){
+            document.getElementById(textId).innerText = value;
+            document.getElementById(menuId).classList.remove("show");
+        }
+
+        window.onclick = function(event) {
+            if(!event.target.closest('.custom-select')){
+                document.querySelectorAll(".select-menu").forEach(menu => menu.classList.remove("show"));
+            }
+        }
+    </script>
+
 </body>
+</html>
+
 </body>
 </html>
