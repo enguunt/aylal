@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayalliin huwiar</title> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <section class="schedul-section">
+        <div class="schedul-header">
+            <h2 class="section-title">Аяллын хуваарь 2026–2027</h2>
+            <div class="custom-select schedule-dropdown">
+                <button class="select-btn" onclick="toggleMenu('schedule-month-menu')">
+                    <span id="month-text">Бүгд</span>
+                    <span><i class="fa-solid fa-angle-down"></i></span>
+                </button>
+                <div class="select-menu" id="schedule-month-menu" >
+                    <a href="index.html" class="dropdown-item back-link"><i class="fa-solid fa-arrow-left-long"></i> Нүүр рүү буцах</a>
+
+                    <button class="select-item" onclick="filterByMonth ('all', 'Бүгд', this)">Бүгд</button>
+                    <button class="select-item" onclick="filterByMonth('2026-12', '2026 оны 12-сар', this)">2026 оны 12-р сар</button>
+                    <button class="select-item" onclick="filterByMonth ('2027-1', '2027 оны 1-р сар', this)">2027 оны 1-р сар</button>
+                    <button class="select-item" onclick="filterByMonth ('2027-2', '2027 оны 2-р сар', this)">2027 оны 2-р сар</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="tour-card">
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge">
+                    <span class="month">12-p</span>
+                    <span class="day">9</span>
+                </div>
+                <h3 class="tour-title">Манжуур-Хайлаар шууд нислэгтэй аялал</h3>
+                <p class="tour-duration">4 өдөр / 3 шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">1,090,000₮</span>
+                </div>
+            </div>
+            
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">9</span>
+                </div>
+                <h3 class="tour-title">Хайнан арлын (шууд нислэгтэй)</h3>
+                <p class="tour-duration">8өдөр - 7шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">2,790,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">10</span>
+                </div>
+                <h3 class="tour-title">Манжуур хотын автобустай аялал</h3>
+                <p class="tour-duration">6өдөр - 5шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">350,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">10</span>
+                </div>
+                <h3 class="tour-title">Тайланд улсын Бангкок Паттаяа хотын шууд нислэг</h3>
+                <p class="tour-duration">8өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">4,990,000₮</span>
+                </div>
+            </div>
+
+             <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">10</span>
+                </div>
+                <h3 class="tour-title">Тайланд улсын газар нислэг хосолсон аялал</h3>
+                <p class="tour-duration">11өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">3,350,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">11</span>
+                </div>
+                <h3 class="tour-title">Хайлаар Манжуур Шууд нислэгтэй аялал </h3>
+                <p class="tour-duration">3өдөр - 4шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">890,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">11</span>
+                </div>
+                <h3 class="tour-title">Хайнан арлын газар нислэг хосолсон аялал </h3>
+                <p class="tour-duration">10өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">3,190,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">14</span>
+                </div>
+                <h3 class="tour-title">Хайлаар Манжуур шууд нислэгтэй аялал </h3>
+                <p class="tour-duration">5өдөр - 4шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">990,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">15</span>
+                </div>
+                <h3 class="tour-title">Тэнгэрийн хаалганы газар нислэг хосолсон аялал </h3>
+                <p class="tour-duration">6өдөр - 5шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">2,650,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">15</span>
+                </div>
+                <h3 class="tour-title">Хайнан арлын газар нислэг хосолсон аялал </h3>
+                <p class="tour-duration">10өдөр - 9шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">3,190,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">20</span>
+                </div>
+                <h3 class="tour-title">Хөх хотын бүтэн нарийн шинжилгээтэй аялал </h3>
+                <p class="tour-duration">7өдөр - 6шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">1,290,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">21</span>
+                </div>
+                <h3 class="tour-title">Хайлаар Манжуур Шууд нислэгтэй аялал </h3>
+                <p class="tour-duration">4өдөр - 3шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">990,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">22</span>
+                </div>
+                <h3 class="tour-title">Шанхай хотын шууд нислэгтэй аялал </h3>
+                <p class="tour-duration">6өдөр - 5шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">2,890,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">23</span>
+                </div>
+                <h3 class="tour-title">Шенжень - Хонгконг - Макао аялал </h3>
+                <p class="tour-duration">8өдөр - 7шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">3,790,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">24</span>
+                </div>
+                <h3 class="tour-title">Тайланд улсын Бангкок хотын нислэг </h3>
+                <p class="tour-duration">8өдөр - 7шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">5,590,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2026-12">
+                <div class="date-badge"> 
+                    <span class="month">12-p</span>
+                    <span class="day">24</span>
+                </div>
+                <h3 class="tour-title">Тайланд улсын Паттаяа хотын ниёлэг </h3>
+                <p class="tour-duration">8өдөр - 7шөнө</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">5,790,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-1">
+                <div class="date-badge">
+                    <span class="month">1-p</span>
+                    <span class="day">1</span>
+                </div>
+                <h3 class="tour-title">Египт улсын шууд нислэгтэй аялал</h3>
+                <p class="tour-duration">4өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">5,990,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-1">
+                <div class="date-badge">
+                    <span class="month">1-p</span>
+                    <span class="day">2</span>
+                </div>
+                <h3 class="tour-title">Хайлаар-Манжуур нислэгтэй аялал</h3>
+                <p class="tour-duration">4өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">990,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-1">
+                <div class="date-badge">
+                    <span class="month">1-p</span>
+                    <span class="day">10</span>
+                </div>
+                <h3 class="tour-title">Фукуок арлын чөлөөт аялал</h3>
+                <p class="tour-duration">8өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">5,090,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-1">
+                <div class="date-badge">
+                    <span class="month">1-p</span>
+                    <span class="day">11</span>
+                </div>
+                <h3 class="tour-title">Хайлаар-Манжуур нислэгтэй аялал</h3>
+                <p class="tour-duration">4өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">1,090,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-1">
+                <div class="date-badge">
+                    <span class="month">1-p</span>
+                    <span class="day">13</span>
+                </div>
+                <h3 class="tour-title">Хайнан арлын аялал (шууд нислэгтэй)</h3>
+                <p class="tour-duration">8өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">3,590,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-1">
+                <div class="date-badge">
+                    <span class="month">1-p</span>
+                    <span class="day">14</span>
+                </div>
+                <h3 class="tour-title">Тайланд улсын Паттаяа хотын шууд нислэг</h3>
+                <p class="tour-duration">8өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">3,590,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-1">
+                <div class="date-badge">
+                    <span class="month">1-p</span>
+                    <span class="day">24</span>
+                </div>
+                <h3 class="tour-title">Фукуок арлын чөлөөт аялал</h3>
+                <p class="tour-duration">8өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">4,890,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-1">
+                <div class="date-badge">
+                    <span class="month">1-p</span>
+                    <span class="day">31</span>
+                </div>
+                <h3 class="tour-title">Пукет арлын аялал</h3>
+                <p class="tour-duration">8өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">5,690,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-2">
+                <div class="date-badge">
+                    <span class="month">2-p</span>
+                    <span class="day">3</span>
+                </div>
+                <h3 class="tour-title">Хайнан арлын аялал (шууд нислэгтэй)</h3>
+                <p class="tour-duration">8өдөр Хятад</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">3,790,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-2">
+                <div class="date-badge">
+                    <span class="month">2-p</span>
+                    <span class="day">4</span>
+                </div>
+                <h3 class="tour-title">Турк улсын 2 хотын аялал</h3>
+                <p class="tour-duration">7өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">4,590,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-2">
+                <div class="date-badge">
+                    <span class="month">2-p</span>
+                    <span class="day">6</span>
+                </div>
+                <h3 class="tour-title">Фукуок арлын чөлөөт аялал</h3>
+                <p class="tour-duration">8өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">6,590,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-2">
+                <div class="date-badge">
+                    <span class="month">2-p</span>
+                    <span class="day">18</span>
+                </div>
+                <h3 class="tour-title">Шанхай хотын шууд нислэгтэй аялал </h3>
+                <p class="tour-duration">6өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">3,990,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-2">
+                <div class="date-badge">
+                    <span class="month">2-p</span>
+                    <span class="day">20</span>
+                </div>
+                <h3 class="tour-title">Турк улсын 2 хотын аялал </h3>
+                <p class="tour-duration">7өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">4,798,000₮</span>
+                </div>
+            </div>
+            
+            <div class="card-grid" date-month="2027-2">
+                <div class="date-badge">
+                    <span class="month">2-p</span>
+                    <span class="day">21</span>
+                </div>
+                <h3 class="tour-title">Пукет арлын аялал</h3>
+                <p class="tour-duration">8өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">5,699,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-2">
+                <div class="date-badge">
+                    <span class="month">2-p</span>
+                    <span class="day">24</span>
+                </div>
+                <h3 class="tour-title">Хайнан арлын аялал шууд нислэгтэй</h3>
+                <p class="tour-duration">8өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">3,590,000₮</span>
+                </div>
+            </div>
+
+            <div class="card-grid" date-month="2027-2">
+                <div class="date-badge">
+                    <span class="month">2-p</span>
+                    <span class="day">27</span>
+                </div>
+                <h3 class="tour-title">Турк улсын 2 хотын аялал</h3>
+                <p class="tour-duration">7өдөр</p>
+                <div class="start-price">
+                    <span class="price-label">Эхлэх үнэ</span>
+                    <span class="price-value">4,590,000₮</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        function toggleMenu(menuId){
+            document.getElementById(menuId).classList.toggle("show");
+        }
+
+        function filterByMonth(month, text){
+            document.getElementById("month-text").innerText = text;
+
+            document.querySelectorAll(".card-grid").forEach(card => {
+                if(month == "all" || card.getAttribute("date-month") === month){
+                    card.style.display = "flex";
+                } else{
+                    card.style.display = "none";
+                }
+            });
+
+            const menu = document.getElementById("schedule-month-menu");
+            if (menu) menu.classList.remove("show");
+        }
+
+        window.onload = function(){
+            const urlParams = new URLSearchParams(window.location.search);
+            const selectedMonth = urlParams.get('month') || 'all';
+
+            const monthNames = {
+                'all': 'Бүгд',
+                '2026-12': '2026 оны 12-р сар',
+                '2027-1': '2027 оны 1-р сар',
+                '2027-2': '2027 оны 1-р сар'
+            };
+            filterByMonth(selectedMonth, monthNames[selectedMonth] || 'Бүгд');
+         };
+
+        window.onclick = function(event){
+            if(!event.target.closest('.custom-select')) {
+                document.querySelectorAll('.select-menu').forEach(menu => menu.classList.remove("show"));
+            }
+        }
+    </script>
+</body>
+</html>
