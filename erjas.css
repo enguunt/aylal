@@ -1,0 +1,208 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 14px;
+    color: #292524;
+    font-family: "Times New Roman", serif;
+    background: linear-gradient(145deg, #f5f1ee, #e9e2df);
+}
+
+.tour-section {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.filter button {
+    min-width: 100px;
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 7px;
+    background: #d2cece;
+    box-shadow: 0 2px 4px #0003;
+    color: #555;
+    font: 12px "Times New Roman", serif;
+    cursor: pointer;
+}
+
+.filter button:hover {
+    transform: translateY(-1px);
+    background: #c5c0bf;
+}
+
+.filter .active {
+    background: #111;
+    color: white;
+}
+
+.tour-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #d5d0d0;
+    border-radius: 13px;
+    background: white;
+    box-shadow: 0 3px 6px #0004;
+}
+
+.image {
+    position: relative;
+    height: clamp(105px, 29vw, 205px);
+    overflow: hidden;
+}
+
+.image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 60%;
+}
+
+.badge,
+.day {
+    position: absolute;
+    padding: 3px 7px;
+    border-radius: 10px;
+    background: #f5f2ebdd;
+    color: #333;
+    font-size: 10px;
+}
+
+.badge {
+    top: 6px;
+    left: 6px;
+}
+
+.day {
+    right: 6px;
+    bottom: 6px;
+}
+
+.content {
+    padding: 10px 12px 12px;
+}
+
+.flight {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+    margin: 0 0 5px;
+
+    color: #555;
+    font-size: 11px;
+}
+
+.flight-line {
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+
+.card h2 {
+    overflow: hidden;
+    margin: 0 0 4px;
+    font-size: clamp(12px, 1.5vw, 17px);
+    line-height: 1.1;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.desc {
+    display: -webkit-box;
+    overflow: hidden;
+    min-height: 28px;
+    margin: 0 0 7px;
+    color: #666;
+    font-size: 10px;
+    line-height: 1.25;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+    padding-top: 5px;
+    border-top: 1px solid #ddd;
+}
+
+.bottom small {
+    color: #666;
+    font-size: 10px;
+}
+
+.price {
+    margin: 1px 0 0;
+    font-size: clamp(15px, 2vw, 20px);
+}
+
+.details {
+    flex: 0 0 auto;
+    padding: 4px 9px;
+    border-radius: 12px;
+    background: #e8e6e6;
+    color: #555;
+    font-size: 10px;
+    text-decoration: none;
+}
+
+/* Mobile layout */
+@media (max-width: 420px) {
+    body {
+        padding: 10px;
+    }
+
+    .tour-grid {
+        gap: 18px 13px;
+    }
+
+    .filter {
+        gap: 7px;
+        margin-bottom: 14px;
+    }
+
+    .filter button {
+        min-width: 0;
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    .content {
+        padding: 8px 9px 10px;
+    }
+
+    .card h2 {
+        font-size: 11px;
+    }
+
+    .flight,
+    .desc {
+        font-size: 9px;
+    }
+
+    .details {
+        padding: 3px 7px;
+        font-size: 9px;
+    }
+}
+
+
