@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuur huudas</title>
+    <link rel="stylesheet" href="style.css" >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <div class="search-box">
+        <div class="search-grid">
+            
+            <div class="filter-group">
+                <label class="labelo">🌍 Бүс Нутаг / Чиглэл</label>
+                <div class="custom-select">
+                    <button class="selected-btn" onclick="toggleMenu('month-menu')">
+                        <span>Аялалын хуваарь (2026-2027)</span>
+                        <span><i class="fa-solid fa-angle-down"></i></span>
+                    </button>
+                    <div class="select-menu" id="month-menu">
+                        <a href="schedule.html?month=all" class="selected-item">Бүгд</a>
+                        <a href="schedule.html?month=2026-12" class="selected-item">2026 оны 12-р сар</a>
+                        <a href="schedule.html?month=2027-1" class="selected-item">2027 оны 1-р сар</a>
+                        <a href="schedule.html?month=2027-2" class="selected-item">2027 оны 2-р сар</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label class="labelo">📅 Улирал / Сар</label>
+                <div class="custom-select">
+                    <button class="selected-btn" onclick="toggleMenu('season-menu')">
+                        <span id="season-text">Өвөл (12- 2 сар)</span>
+                        <span><i class="fa-solid fa-angle-down"></i></span>
+                    </button>
+                    <div class="select-menu" id="season-menu">
+                        <button class="selected-item" onclick="selectOption('season-text', 'Өвөл(12- 2сар)', 'season-menu')">Өвөл (12- 2 сар)</button>
+                        <button class="selected-item" onclick="selectOption('season-text', 'Хавар (3- 5 сар)', 'season-menu')">Хавар(3- 5 сар)</button>
+                        <button class="selected-item" onclick="selectOption('season-text', 'Зун (6- 8 сар)','season-menu')">Зун (6- 8сар)</button>
+                        <button class="selected-item" onclick="selectOption('season-text', 'Намар (9- 11сар)', 'season-menu')">Намар (9- 11 сар)</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label class="labelo">👥 Аялагчдын Тоо</label>
+                 <div class="custom-select">
+                    <button class="selected-btn" onclick="toggleMenu('guest-menu')">
+                        <span id="guest-text">1-2 хүн (Ганцаар / Хосоор)</span>
+                        <span><i class="fa-solid fa-angle-down"></i></span>
+                    </button>
+                    <div class="select-menu" id="guest-menu">
+                        <button class="selected-item" onclick="selectOption('guest-text', '1-2 хүн (Ганцаар / Хосоор)', 'guest-menu')">1-2 хүн (Ганцаар / Хосоор)</button>
+                        <button class="selected-item" onclick="selectOption('guest-text', '3-5 хүн (Гэр Бүл)', 'guest-menu')">3-5 хүн (Гэр Бүл)</button>
+                        <button class="selected-item" onclick="selectOption('guest-text', '6+ хүн (Хамт олон)', 'guest-menu')">6+ хүн (Хамт олон)</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <label class="labelo">🕒 Аяллын Хугацаа</label>
+                <div class="custom-select">
+                    <button class="selected-btn" onclick="toggleMenu('duration-menu')">
+                        <span id="duration-text">4 өдөр / 3 шөнө</span>
+                        <span><i class="fa-solid fa-angle-down"></i></span>
+                    </button>
+                    <div class="select-menu" id="duration-menu">
+                        <button class="selected-item" onclick="selectOption('duration-text', '4 өдөр / 3 шөнө', 'duration-menu')">4 өдөр / 3 шөнө</button>
+                        <button class="selected-item" onclick="selectOption('duration-text', '7 өдөр / 6 шөнө', 'duration-menu')">7 өдөр / 6 шөнө</button>
+                        <button class="selected-item" onclick="selectOption('duration-text', '8 өдөр / 7 шөнө', 'duration-menu')">8 өдөр / 7 шөнө</button>
+                        <button class="selected-item" onclick="selectOption('duration-text', '10 өдөр / 9 шөнө', 'duration-menu')">10 өдөр / 9 шөнө</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu(menuId){
+            document.querySelectorAll(".select-menu").forEach(menu => {
+                if (menu.id !== menuId) menu.classList.remove("show");
+            });
+            document.getElementById(menuId).classList.toggle("show");
+        }
+
+        function selectOption(textId, value, menuId){
+            document.getElementById(textId).innerText = value;
+            document.getElementById(menuId).classList.remove("show");
+        }
+
+        window.onclick = function(event) {
+            if(!event.target.closest('.custom-select')){
+                document.querySelectorAll(".select-menu").forEach(menu => menu.classList.remove("show"));
+            }
+        }
+    </script>
+</body>
+</html>
