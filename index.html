@@ -1,99 +1,48 @@
-<!DOCTYPE html>
-<html lang="en">
+﻿<!DOCTYPE html>
+<html lang="mn">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuur huudas</title>
-    <link rel="stylesheet" href="style.css" >
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <title>Алдартай аяллууд</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="search-box">
-        <div class="search-grid">
-            
-            <div class="filter-group">
-                <label class="labelo">🌍 Бүс Нутаг / Чиглэл</label>
-                <div class="custom-select">
-                    <button class="selected-btn" onclick="toggleMenu('month-menu')">
-                        <span>Аялалын хуваарь (2026-2027)</span>
-                        <span><i class="fa-solid fa-angle-down"></i></span>
-                    </button>
-                    <div class="select-menu" id="month-menu">
-                        <a href="schedule.html?month=all" class="selected-item">Бүгд</a>
-                        <a href="schedule.html?month=2026-12" class="selected-item">2026 оны 12-р сар</a>
-                        <a href="schedule.html?month=2027-1" class="selected-item">2027 оны 1-р сар</a>
-                        <a href="schedule.html?month=2027-2" class="selected-item">2027 оны 2-р сар</a>
-                    </div>
-                </div>
+    <main>
+        <section class="tour-section" aria-label="Аяллын багцууд">
+            <nav class="filter" aria-label="Аяллын бүсээр шүүх">
+                <button class="active" type="button">БҮГД <span>(6)</span></button>
+                <button type="button">ЗҮҮН АЗИ</button>
+                <button type="button">ЗҮҮН ӨМНӨД АЗИ</button>
+                <button type="button">ТӨВ АЗИ</button>
+            </nav>
+
+            <div class="tour-grid" id="tours">
+                <article class="card">
+                    <div class="image"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Японы Киото хотын гудамж"><span class="badge">Визтэй</span><span class="day">6 өдөр / 5 шөнө</span></div>
+                    <div class="content"><p class="flight"><span aria-hidden="true">✈</span> УБ-аас нислэгтэй <span class="flight-line"></span></p><h2>Япон — Токио, Киото</h2><p class="desc">Эртний сүм хийд, орчин үеийн хотын хослолыг мэдрээрэй.</p><div class="bottom"><div><small>Нэг хүний үнэ:</small><p class="price">3,950,000 <span>₮</span></p></div><a class="details" href="#tours">Дэлгэрэнгүй <span aria-hidden="true">→</span></a></div></div>
+                </article>
+                <article class="card">
+                    <div class="image"><img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Сөүл хотын уламжлалт ордон"><span class="badge">Визтэй</span><span class="day">5 өдөр / 4 шөнө</span></div>
+                    <div class="content"><p class="flight"><span aria-hidden="true">✈</span> УБ-аас нислэгтэй <span class="flight-line"></span></p><h2>Солонгос — Сөүл</h2><p class="desc">К-поп, амттай хоол, түүхэн ордонтой Сөүл хоттой танилцаарай.</p><div class="bottom"><div><small>Нэг хүний үнэ:</small><p class="price">2,450,000 <span>₮</span></p></div><a class="details" href="#tours">Дэлгэрэнгүй <span aria-hidden="true">→</span></a></div></div>
+                </article>
+                <article class="card">
+                    <div class="image"><img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Вьетнамын Халонг булан"><span class="badge">Визтэй</span><span class="day">7 өдөр / 6 шөнө</span></div>
+                    <div class="content"><p class="flight"><span aria-hidden="true">✈</span> УБ-аас нислэгтэй <span class="flight-line"></span></p><h2>Вьетнам — Ханой, Халонг</h2><p class="desc">Маргад ногоон булан, өвөрмөц соёл, амтат хоол таныг хүлээж байна.</p><div class="bottom"><div><small>Нэг хүний үнэ:</small><p class="price">3,250,000 <span>₮</span></p></div><a class="details" href="#tours">Дэлгэрэнгүй <span aria-hidden="true">→</span></a></div></div>
+                </article>
+                <article class="card">
+                    <div class="image"><img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Тайландын Бангкок хотын сүм"><span class="badge">Визтэй</span><span class="day">8 өдөр / 7 шөнө</span></div>
+                    <div class="content"><p class="flight"><span aria-hidden="true">✈</span> УБ-аас нислэгтэй <span class="flight-line"></span></p><h2>Тайланд — Бангкок, Пукет</h2><p class="desc">Алтан сүм, халуун орны далайн эрэгт мартагдашгүй амраарай.</p><div class="bottom"><div><small>Нэг хүний үнэ:</small><p class="price">3,690,000 <span>₮</span></p></div><a class="details" href="#tours">Дэлгэрэнгүй <span aria-hidden="true">→</span></a></div></div>
+                </article>
+                <article class="card">
+                    <div class="image"><img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Сингапурын орчин үеийн хотын өнгө төрх"><span class="badge">Визтэй</span><span class="day">5 өдөр / 4 шөнө</span></div>
+                    <div class="content"><p class="flight"><span aria-hidden="true">✈</span> УБ-аас нислэгтэй <span class="flight-line"></span></p><h2>Сингапур — Хотын аялал</h2><p class="desc">Ирээдүй мэт цэцэрлэг, гайхалтай архитектурыг нээн мэдрээрэй.</p><div class="bottom"><div><small>Нэг хүний үнэ:</small><p class="price">4,150,000 <span>₮</span></p></div><a class="details" href="#tours">Дэлгэрэнгүй <span aria-hidden="true">→</span></a></div></div>
+                </article>
+                <article class="card">
+                    <div class="image"><img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Хятадын Цагаан хэрэм"><span class="badge">Визтэй</span><span class="day">6 өдөр / 5 шөнө</span></div>
+                    <div class="content"><p class="flight"><span aria-hidden="true">✈</span> УБ-аас нислэгтэй <span class="flight-line"></span></p><h2>Хятад — Бээжин</h2><p class="desc">Цагаан хэрэм, Хориотой хот зэрэг түүхэн дурсгалт газруудаар аялна.</p><div class="bottom"><div><small>Нэг хүний үнэ:</small><p class="price">2,850,000 <span>₮</span></p></div><a class="details" href="#tours">Дэлгэрэнгүй <span aria-hidden="true">→</span></a></div></div>
+                </article>
             </div>
-
-            <div class="filter-group">
-                <label class="labelo">📅 Улирал / Сар</label>
-                <div class="custom-select">
-                    <button class="selected-btn" onclick="toggleMenu('season-menu')">
-                        <span id="season-text">Өвөл (12- 2 сар)</span>
-                        <span><i class="fa-solid fa-angle-down"></i></span>
-                    </button>
-                    <div class="select-menu" id="season-menu">
-                        <button class="selected-item" onclick="selectOption('season-text', 'Өвөл(12- 2сар)', 'season-menu')">Өвөл (12- 2 сар)</button>
-                        <button class="selected-item" onclick="selectOption('season-text', 'Хавар (3- 5 сар)', 'season-menu')">Хавар(3- 5 сар)</button>
-                        <button class="selected-item" onclick="selectOption('season-text', 'Зун (6- 8 сар)','season-menu')">Зун (6- 8сар)</button>
-                        <button class="selected-item" onclick="selectOption('season-text', 'Намар (9- 11сар)', 'season-menu')">Намар (9- 11 сар)</button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="filter-group">
-                <label class="labelo">👥 Аялагчдын Тоо</label>
-                 <div class="custom-select">
-                    <button class="selected-btn" onclick="toggleMenu('guest-menu')">
-                        <span id="guest-text">1-2 хүн (Ганцаар / Хосоор)</span>
-                        <span><i class="fa-solid fa-angle-down"></i></span>
-                    </button>
-                    <div class="select-menu" id="guest-menu">
-                        <button class="selected-item" onclick="selectOption('guest-text', '1-2 хүн (Ганцаар / Хосоор)', 'guest-menu')">1-2 хүн (Ганцаар / Хосоор)</button>
-                        <button class="selected-item" onclick="selectOption('guest-text', '3-5 хүн (Гэр Бүл)', 'guest-menu')">3-5 хүн (Гэр Бүл)</button>
-                        <button class="selected-item" onclick="selectOption('guest-text', '6+ хүн (Хамт олон)', 'guest-menu')">6+ хүн (Хамт олон)</button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="filter-group">
-                <label class="labelo">🕒 Аяллын Хугацаа</label>
-                <div class="custom-select">
-                    <button class="selected-btn" onclick="toggleMenu('duration-menu')">
-                        <span id="duration-text">4 өдөр / 3 шөнө</span>
-                        <span><i class="fa-solid fa-angle-down"></i></span>
-                    </button>
-                    <div class="select-menu" id="duration-menu">
-                        <button class="selected-item" onclick="selectOption('duration-text', '4 өдөр / 3 шөнө', 'duration-menu')">4 өдөр / 3 шөнө</button>
-                        <button class="selected-item" onclick="selectOption('duration-text', '7 өдөр / 6 шөнө', 'duration-menu')">7 өдөр / 6 шөнө</button>
-                        <button class="selected-item" onclick="selectOption('duration-text', '8 өдөр / 7 шөнө', 'duration-menu')">8 өдөр / 7 шөнө</button>
-                        <button class="selected-item" onclick="selectOption('duration-text', '10 өдөр / 9 шөнө', 'duration-menu')">10 өдөр / 9 шөнө</button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        function toggleMenu(menuId){
-            document.querySelectorAll(".select-menu").forEach(menu => {
-                if (menu.id !== menuId) menu.classList.remove("show");
-            });
-            document.getElementById(menuId).classList.toggle("show");
-        }
-
-        function selectOption(textId, value, menuId){
-            document.getElementById(textId).innerText = value;
-            document.getElementById(menuId).classList.remove("show");
-        }
-
-        window.onclick = function(event) {
-            if(!event.target.closest('.custom-select')){
-                document.querySelectorAll(".select-menu").forEach(menu => menu.classList.remove("show"));
-            }
-        }
-    </script>
+        </section>
+    </main>
 </body>
 </html>
