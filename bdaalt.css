@@ -8,6 +8,8 @@ html{
 }
 
 body {
+    width: 100%;
+    height: 100%;
     background-color: #dfdfdf;
     font-family: Arial, Helvetica, sans-serif;
     overflow-x: hidden;
@@ -89,15 +91,18 @@ body {
 }
 
 .video {
-    width: 100%;
-    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
     object-fit: cover;
     filter: contrast(1.08) saturate(1.1);
 }
 
 .text {
     position: absolute;
-    top: 130px;
+    top: 100px;
     left: 10%;
     max-width: 55%;
     color: #fff;
@@ -109,10 +114,15 @@ body {
     font-weight: bold;
     font-family: Georgia, 'Times New Roman', Times, serif;
     text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.7);
+    line-height: 1.4;
+
 }
 
 .text span {
     color: rgb(40, 61, 250);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 100px; 
+
 }
 
 .text2 {
@@ -127,7 +137,7 @@ body {
     font-size: 26px;
     font-family: Georgia, 'Times New Roman', Times, serif;
     text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.7);
-    line-height: 1.6;
+    line-height: 1.55;
 }
 
 .text2 span {
@@ -187,7 +197,6 @@ body {
 .button1:hover a, .button3:hover a { color: white; }
 .button2:hover { background-color: rgba(255, 255, 255, 0.25); }
 
-/* Login Modal */
 .login_box {
     width: 410px;
     background-color: white;
@@ -244,7 +253,7 @@ body {
 .burt p { margin: 0; font-size: 14px; }
 .burt a { color: black; font-weight: bold; text-decoration: none; font-size: 14px; }
 
-@media (max-width: 1024){
+@media (max-width: 1024px){
     .menu{
         gap: 30px;
     }
@@ -276,6 +285,8 @@ body {
         top: 0;
         left: 0;
         z-index: 0;
+        width: 100%;
+        min-height: 100vh;
     }
     .text, .text2{
         position: relative;
